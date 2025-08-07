@@ -1,0 +1,52 @@
+.form
+        {
+            background-color: #dad9de;
+            width: 400px;
+            height: 200px;
+            border-radius: 25px;
+            margin: 100px auto;
+            padding: 2rem;
+            box-shadow: 10px 10px 10px rgba(24, 16, 16, 0.1); 
+            font-size: 30px;
+        }
+        .form input
+        {
+            /* width: 94%; */
+            padding: 0.5rem;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            /* margin-top: 1rem; */
+            margin-bottom:1rem;
+        }
+        .i1
+        {
+            width: 94%;
+            height: 20px;
+        }
+        .i2
+        {
+            width: 70%;
+            margin-top:20px;
+        }
+        .i3
+        {
+            margin-top:-88px;
+            margin-left:300px;
+            width: 30%;
+        }
+        .i3 input
+        {
+            width: 50%;
+        }
+        h1
+        {
+            font-size: 50px;
+            text-align: center;
+            color: rgb(31, 87, 45);
+        }
+        .but
+        {
+            font-size: 20px;
+            padding: 10px 30px;
+            margin:100px 150px;
+        }

@@ -1,0 +1,103 @@
+body
+{
+    background-color: rgba(41, 29, 29, 0.327);
+    background-image: url('../photos/heli10.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size:cover;
+}
+header {
+    background-color: #ffffffd0;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+}
+#hel
+{
+  color: #000000ec;
+  font-size: 220px;
+  width: 50px;
+  margin-top: -650px;
+  margin-left: 5px;
+  font-family: "Dancing Script", cursive;
+  /* font-family: "Protest Revolution", sans-serif; */
+}
+#hell
+{
+  color: #fffffffa;
+  font-size: 200px;
+  width: 50px;
+  margin-top: -200px;
+  margin-left: 5px;
+  font-family: "Dancing Script", cursive;
+}
+#divf
+{
+    background-color: #ffffffe8;
+    width: 300px;
+    border-radius: 25px;
+    margin: 100px 1100px;
+    padding: 2rem;
+    box-shadow: 10px 10px 10px rgba(24, 16, 16, 0.1); 
+}
+
+#divf form a
+{
+  font-size: 19px;
+  color:  #385898;
+  text-decoration: none;
+  margin-left: 70px;
+}
+h1
+{
+    text-align: center;
+    color: rgb(31, 87, 45);
+}
+input {
+    width: 94%;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-top: 1rem;
+}
+label {
+    display:block;
+    margin-top: 2rem;
+    font-weight: bold;
+}
+
+#butt 
+{
+    width: 100%;
+    padding: 0.75rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    background-color: rgb(31, 87, 45);
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+@media screen and (max-width: 1350px) {
+    #divf {
+      width: 40%;
+      margin-left:none;
+      padding:40px;
+    }
+  }
+@media screen and (max-width: 1100px) {
+    #divf {
+      width: 50%;
+      margin-left:none;
+      padding:40px;
+    }
+  }
+@media screen and (max-width: 700px) {
+    #divf {
+      width: 80%;
+      margin-left:none;
+      padding:40px;
+    }
+  }
